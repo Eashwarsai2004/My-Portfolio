@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eashwarsai Yamsani | Software Engineering Portfolio</title>
+    <meta name="description" content="Personal portfolio of Eashwarsai Yamsani, an Integrated M.Tech Computer Science student at VIT-AP specializing in software development, Java, Flask, and cloud systems.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Eashwarsai Yamsani</a>
+            
+            <button class="nav-toggle" aria-label="toggle navigation" id="navToggle">
+                <span class="hamburger"></span>
+            </button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <!-- Sun Icon -->
+                <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <!-- Moon Icon -->
+                <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">Available for Internships</span>
+                <h1 class="hero-title">Eashwarsai Yamsani</h1>
+                <p class="hero-subtitle">Integrated M.Tech Student in Computer Science & Engineering</p>
+                <p class="hero-description">
+                    Passionate Computer Science student and aspiring Software Engineer with practical experience in Java, web development, Flask, and database management. Eager to solve real-world problems and contribute to innovative software projects.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#resume" class="btn btn-secondary">View Resume</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-graphic">
+                <div class="code-window">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="code-title">DeveloperProfile.java</span>
+                    </div>
+                    <pre class="code-body"><code><span class="keyword">public class</span> <span class="class-name">EashwarsaiYamsani</span> {
+    <span class="keyword">private String</span> role = <span class="string">"Software Engineer Intern"</span>;
+    <span class="keyword">private String</span> education = <span class="string">"Integrated M.Tech @ VIT-AP"</span>;
+    <span class="keyword">private String[]</span> coreSkills = {
+        <span class="string">"Java"</span>, <span class="string">"Python"</span>, <span class="string">"Flask"</span>, <span class="string">"MySQL"</span>, <span class="string">"AWS S3"</span>
+    };
+
+    <span class="keyword">public void</span> <span class="method">displayObjective</span>() {
+        <span class="comment">// Practical experience in software dev</span>
+        <span class="class-name">System</span>.out.println(<span class="string">"Seeking internship opportunity..."</span>);
+    }
+}</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I am currently pursuing my <strong>Integrated M.Tech in Computer Science and Engineering</strong> at <strong>Vellore Institute of Technology (VIT) - AP</strong>. With an expected graduation in 2027, my studies blend robust theoretical foundations in core computer science with extensive hands-on software development.
+                    </p>
+                    <p>
+                        I focus on backend development, web architecture, cloud workflows, and integrating AI services into practical applications. I enjoy building systems that solve practical challenges, such as automated face-based attendance trackers or secure, scalable cloud storage APIs.
+                    </p>
+                </div>
+                <div class="about-details">
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                        </div>
+                        <h3>Education</h3>
+                        <p>VIT-AP University</p>
+                        <p class="sub-text">Integrated M.Tech in CSE (Expected 2027)</p>
+                    </div>
+                    <div class="detail-card">
+                        <div class="detail-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                        </div>
+                        <h3>Areas of Interest</h3>
+                        <ul class="interest-list">
+                            <li>Software Development</li>
+                            <li>Web Development</li>
+                            <li>Backend Systems</li>
+                            <li>Cloud Computing</li>
+                            <li>AI Applications</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section-bg section-padding" id="education">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Education</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022 - 2027</div>
+                    <div class="timeline-content">
+                        <h3>Integrated M.Tech in Computer Science and Engineering</h3>
+                        <p class="timeline-institution">Vellore Institute of Technology – AP</p>
+                        <div class="timeline-stats">
+                            <span class="stat-badge">CGPA: 8.16 / 10</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Timeline Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Graduated 2022</div>
+                    <div class="timeline-content">
+                        <h3>Intermediate (Class XII)</h3>
+                        <p class="timeline-institution">Sri Chaitanya Junior College</p>
+                        <div class="timeline-stats">
+                            <span class="stat-badge">Percentage: 94.2%</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Timeline Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Graduated 2020</div>
+                    <div class="timeline-content">
+                        <h3>Secondary School (Class X)</h3>
+                        <p class="timeline-institution">SPR School of Excellence</p>
+                        <div class="timeline-stats">
+                            <span class="stat-badge">GPA: 8.3 / 10</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section-padding" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <!-- Category 1 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16.5 9.4 7.55 4.24a1.79 1.79 0 0 0-2.5 1.51v12.5a1.79 1.79 0 0 0 2.5 1.5l8.95-5.15a1.79 1.79 0 0 0 0-3.1Z"/></svg>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python (Fundamentals)</span>
+                        <span class="skill-tag">C++ (Fundamentals)</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <!-- Category 2 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                        <h3>Web Technologies</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                    </div>
+                </div>
+                <!-- Category 3 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
+                        <h3>Backend & Database</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">AWS S3</span>
+                    </div>
+                </div>
+                <!-- Category 4 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                        <h3>Tools</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">MS Excel</span>
+                        <span class="skill-tag">MS Word</span>
+                    </div>
+                </div>
+                <!-- Category 5 -->
+                <div class="skill-category-card">
+                    <div class="skill-category-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                        <h3>Core Computer Science Concepts</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Object-Oriented Programming (OOP)</span>
+                        <span class="skill-tag">Data Structures</span>
+                        <span class="skill-tag">Algorithms</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-bg section-padding" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projects</h2>
+                <div class="section-underline"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">Flask</span>
+                            <span class="tech-badge">OpenCV</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                        <h3 class="project-card-title">Intelligent Face-Based Access & Attendance Platform</h3>
+                        <p class="project-card-desc">
+                            An automated face recognition and live video attendance management pipeline built to secure entry tracking and optimize log recording.
+                        </p>
+                        <ul class="project-features">
+                            <li>Built an end-to-end face recognition pipeline using the face recognition library to generate 128-dimensional facial embeddings and match identities in real time using Euclidean distance.</li>
+                            <li>Engineered a live video processing system using OpenCV that detects, identifies, and logs student attendance automatically, preventing proxies.</li>
+                            <li>Designed a Flask backend with a blueprint-based modular architecture separating Admin, Faculty, and Student roles with dedicated dashboards.</li>
+                            <li>Implemented robust data management using MySQL to store attendance records with Excel export support via openpyxl.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/eashwarsai1" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline placeholder-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">AWS S3</span>
+                            <span class="tech-badge">REST APIs</span>
+                        </div>
+                        <h3 class="project-card-title">Cloud File Upload System</h3>
+                        <p class="project-card-desc">
+                            A cloud-native file storage solution designed for secure and fast direct client-to-cloud uploads.
+                        </p>
+                        <ul class="project-features">
+                            <li>Engineered a cloud-native file upload solution leveraging Amazon S3 for scalable object storage, decoupling file transfer from the application server to reduce latency and improve throughput.</li>
+                            <li>Secured uploads using pre-signed URL workflows generated via the AWS SDK, enabling direct client-to-S3 transfers while protecting backend credentials and enforcing access control.</li>
+                            <li>Developed REST APIs using Spring Boot to manage upload orchestration, validation, and cloud integration workflows.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/eashwarsai1" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline placeholder-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">TypeScript</span>
+                            <span class="tech-badge">Gemini API</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                        </div>
+                        <h3 class="project-card-title">AI-Powered Weather Application</h3>
+                        <p class="project-card-desc">
+                            An LLM-driven weather forecasting application providing structured forecasts with dynamic, context-aware interface themes.
+                        </p>
+                        <ul class="project-features">
+                            <li>Developed a weather application that leverages Google’s Gemini LLM to generate structured real-time weather data including temperature, humidity, UV index, hourly and daily forecasts for any city worldwide.</li>
+                            <li>Engineered prompt templates to instruct the Gemini model to return structured JSON responses, demonstrating practical experience with LLM integration and prompt engineering.</li>
+                            <li>Built a dynamic React + TypeScript frontend with features including metric/imperial unit conversion, favorites management, and weather-condition-based dynamic UI theming.</li>
+                            <li>Handled asynchronous API calls and state management using React hooks to deliver a responsive, user-friendly experience.</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/eashwarsai1" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                                Code
+                            </a>
+                            <a href="#" class="btn btn-sm btn-outline placeholder-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications Section -->
+    <section class="achievements section-padding" id="achievements">
+        <div class="container">
+            <div class="achievements-grid">
+                <!-- Achievements -->
+                <div class="achievements-col">
+                    <div class="section-header">
+                        <h2 class="section-title">Achievements</h2>
+                        <div class="section-underline"></div>
+                    </div>
+                    <ul class="achievement-list">
+                        <li>
+                            <div class="achievement-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                            </div>
+                            <div class="achievement-text">
+                                <strong>Top 15 Placement</strong>: Ranked among the Top 15 out of 100+ teams in HackAura, the flagship hackathon at VITaura’25.
+                            </div>
+                        </li>
+                        <li>
+                            <div class="achievement-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                            </div>
+                            <div class="achievement-text">
+                                Demonstrated strong problem-solving and software development capabilities in a high-pressure competitive environment.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- Certifications -->
+                <div class="certifications-col">
+                    <div class="section-header">
+                        <h2 class="section-title">Certifications</h2>
+                        <div class="section-underline"></div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="cert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                            <h3>Java Course: Mastering the Fundamentals</h3>
+                        </div>
+                        <p class="cert-provider">Issued by Scaler Academy</p>
+                        <p class="cert-details">Focused on core Java concepts, object-oriented principles, and algorithm basics.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume section-bg section-padding" id="resume">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Resume</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="resume-wrapper">
+                <div class="resume-actions">
+                    <p>View or download a printer-friendly version of my professional resume.</p>
+                    <a href="assets/resume.pdf" download class="btn btn-primary">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        Download PDF Resume
+                    </a>
+                </div>
+                
+                <!-- HTML Resume Preview Component -->
+                <div class="resume-preview">
+                    <div class="resume-preview-header">
+                        <h2>Eashwarsai Yamsani</h2>
+                        <p class="resume-preview-contact">
+                            Warangal, India &bull; +91 9392139754 &bull; eashwarsai1@gmail.com
+                        </p>
+                        <p class="resume-preview-links">
+                            <a href="https://github.com/eashwarsai1" target="_blank">GitHub</a> | 
+                            <a href="#" target="_blank" class="placeholder-link">LinkedIn</a>
+                        </p>
+                    </div>
+                    
+                    <div class="resume-preview-body">
+                        <!-- Objective -->
+                        <div class="resume-preview-section">
+                            <h3 class="resume-preview-section-title">Career Objective</h3>
+                            <p>Integrated M.Tech Computer Science student with practical experience in Java, web development, Flask, and MySQL. Seeking a software development internship to apply programming and problem-solving skills while contributing to real-world software projects.</p>
+                        </div>
+                        
+                        <!-- Education -->
+                        <div class="resume-preview-section">
+                            <h3 class="resume-preview-section-title">Education</h3>
+                            <div class="resume-preview-item">
+                                <div class="resume-item-row">
+                                    <strong>Integrated M.Tech in Computer Science and Engineering</strong>
+                                    <strong>CGPA: 8.16</strong>
+                                </div>
+                                <div class="resume-item-row sub">
+                                    <span>Vellore Institute of Technology – AP</span>
+                                    <span>2022 – 2027</span>
+                                </div>
+                            </div>
+                            <div class="resume-preview-item">
+                                <div class="resume-item-row">
+                                    <strong>Intermediate (Class XII) &mdash; Sri Chaitanya Junior College</strong>
+                                    <strong>94.2%</strong>
+                                </div>
+                            </div>
+                            <div class="resume-preview-item">
+                                <div class="resume-item-row">
+                                    <strong>Secondary School (Class X) &mdash; SPR School of Excellence</strong>
+                                    <strong>GPA: 8.3</strong>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skills -->
+                        <div class="resume-preview-section">
+                            <h3 class="resume-preview-section-title">Technical Skills</h3>
+                            <ul class="resume-skills-list">
+                                <li><strong>Programming:</strong> Java, C++ and Python (Fundamentals), JavaScript</li>
+                                <li><strong>Core Concepts:</strong> Object-Oriented Programming, Data Structures, Algorithms</li>
+                                <li><strong>Web Technologies:</strong> HTML, CSS</li>
+                                <li><strong>Backend & Database:</strong> Flask, MySQL</li>
+                                <li><strong>Tools:</strong> Git, GitHub, MS Excel, MS Word</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Me</h2>
+                <div class="section-underline"></div>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>I am actively seeking software development internships and entry-level positions. Please feel free to reach out via email, phone, or connect with me on social platforms!</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="method-details">
+                                <span>Email</span>
+                                <a href="mailto:eashwarsai1@gmail.com">eashwarsai1@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </div>
+                            <div class="method-details">
+                                <span>Phone</span>
+                                <a href="tel:+919392139754">+91 9392139754</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </div>
+                            <div class="method-details">
+                                <span>LinkedIn</span>
+                                <a href="#" target="_blank" class="placeholder-link">Eashwarsai Yamsani</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </div>
+                            <div class="method-details">
+                                <span>GitHub</span>
+                                <a href="https://github.com/eashwarsai1" target="_blank">github.com/eashwarsai1</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3>Send a Message</h3>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Hi Eashwarsai, I'd like to discuss an internship opportunity..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        <div id="formFeedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Eashwarsai Yamsani. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://github.com/eashwarsai1" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="placeholder-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="mailto:eashwarsai1@gmail.com" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Placeholder Link Info Modal -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h3 id="modalTitle">Link Placeholder</h3>
+            <p id="modalBody">This is a placeholder link. The actual link can be added by updating index.html once the site is deployed.</p>
+            <button id="modalCloseBtn" class="btn btn-primary">Okay</button>
+        </div>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
